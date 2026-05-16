@@ -1,0 +1,32 @@
+.root {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 188px;
+  height: 17px;
+}
+
+.label {
+  flex-shrink: 0;
+  min-width: 36px;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-text-primary);
+  line-height: 1;
+}
+
+.track {
+  flex: 1;
+  height: 7px;
+  border-radius: 4px;
+  background: var(--color-progress-track);
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 4px;
+  background: var(--color-progress-fill);
+  box-shadow: var(--shadow-icon);
+  transition: width 0.3s ease;
+}

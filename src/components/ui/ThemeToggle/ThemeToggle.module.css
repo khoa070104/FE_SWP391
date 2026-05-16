@@ -1,0 +1,27 @@
+.switch {
+  position: relative;
+  width: 40px;
+  height: 20px;
+  border-radius: 15px;
+  background: var(--color-text-secondary);
+  transition: background 0.2s ease;
+}
+
+.thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #0e1017;
+  transition: transform 0.2s ease;
+}
+
+.dark .thumb {
+  transform: translateX(0);
+}
+
+.light .thumb {
+  transform: translateX(20px);
+}

@@ -1,0 +1,31 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border-left: 3px solid transparent;
+  color: var(--color-text-secondary);
+  text-align: left;
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    color 0.2s;
+}
+
+.item:hover {
+  color: var(--color-text-primary);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.active {
+  color: var(--color-text-primary);
+  border-left-color: var(--color-nav-active-border);
+  background: var(--color-nav-active-bg);
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 400;
+}

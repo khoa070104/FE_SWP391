@@ -1,0 +1,1 @@
+export { GradientBadge } from './GradientBadge'

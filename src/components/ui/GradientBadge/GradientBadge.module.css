@@ -1,0 +1,21 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 150px;
+  height: 30px;
+  padding: 0 16px;
+  border-radius: var(--radius-badge);
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-text-primary);
+  text-shadow: 1px 2px 2px rgba(0, 0, 0, 0.25);
+}
+
+.course {
+  background: var(--gradient-course-badge);
+}
+
+.diploma {
+  background: var(--gradient-diploma-badge);
+}

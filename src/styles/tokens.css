@@ -1,0 +1,45 @@
+:root {
+  --color-bg-gradient-start: #070a15;
+  --color-bg-gradient-end: #2b3042;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #c0c0c0;
+  --color-text-muted: #1a1a1a;
+  --color-primary: #00f5fc;
+  --color-primary-glow: rgba(0, 245, 252, 0.3);
+  --color-topbar-overlay: rgba(0, 0, 0, 0.5);
+  --color-search-bg: rgba(166, 166, 166, 0.5);
+  --color-card-gradient-start: rgba(51, 50, 59, 0.5);
+  --color-card-gradient-end: rgba(118, 118, 118, 0);
+  --color-progress-track: rgba(192, 192, 192, 0.35);
+  --color-progress-fill: #00f5fc;
+  --color-nav-active-border: #00f5fc;
+  --color-nav-active-bg: rgba(0, 245, 252, 0.08);
+  --gradient-course-badge: linear-gradient(
+    96.28deg,
+    #ffd833 0.43%,
+    #48b266 99.46%
+  );
+  --gradient-diploma-badge: linear-gradient(
+    96.28deg,
+    #ff33d2 0.43%,
+    #4893b2 99.46%
+  );
+  --gradient-page-bg: linear-gradient(
+    138.93deg,
+    #070a15 7.55%,
+    #2b3042 100%
+  );
+  --gradient-sidebar: linear-gradient(
+    180deg,
+    rgba(51, 50, 59, 0.5) 0%,
+    rgba(118, 118, 118, 0) 100%
+  );
+  --font-family: 'Montserrat', system-ui, sans-serif;
+  --sidebar-width: 250px;
+  --topbar-height: 70px;
+  --radius-card: 20px;
+  --radius-search: 25px;
+  --radius-badge: 5px;
+  --shadow-sidebar: 0 4px 10px 5px rgba(0, 0, 0, 0.1);
+  --shadow-icon: 0.5px 0.5px 2px rgba(0, 245, 252, 0.3);
+}
